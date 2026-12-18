@@ -267,6 +267,9 @@ a.polaroid:hover {
     width: 100%;
     aspect-ratio: 1/1;
 }
+.polaroid.long iframe {
+    aspect-ratio: 2/1
+}
 @media (min-width: 768px) {
     .polaroid {
         margin: 30px;
